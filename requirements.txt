@@ -1,0 +1,32 @@
+# Core data
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+openpyxl>=3.1
+xlrd>=2.0
+
+# HTTP / parsing
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+html5lib>=1.1
+
+# ML
+scikit-learn>=1.3
+xgboost>=2.0
+shap>=0.43
+
+# Dashboard
+streamlit>=1.36
+plotly>=5.18
+
+# Scheduling
+schedule>=1.2
+APScheduler>=3.10
+
+# LLM (optional — install if API key provided)
+openai>=1.10
+
+# Dev / test
+pytest>=7.4
+pytest-cov>=4.1
